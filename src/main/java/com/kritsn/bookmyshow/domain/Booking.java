@@ -43,6 +43,9 @@ public class Booking {
     @Column(nullable = false)
     private LocalDateTime createdAt;
 
+    @Column(nullable = false)
+    private String status; // ACTIVE, CANCELLED
+
     protected Booking() {
     }
 
@@ -55,6 +58,7 @@ public class Booking {
         this.totalDiscount = totalDiscount;
         this.totalPayable = totalPayable;
         this.createdAt = createdAt;
+        this.status = "ACTIVE";
     }
 
     public Long getId() {
@@ -88,5 +92,12 @@ public class Booking {
     public LocalDateTime getCreatedAt() {
         return createdAt;
     }
-}
 
+    public String getStatus() {
+        return status;
+    }
+
+    public void cancel() {
+        this.status = "CANCELLED";
+    }
+}

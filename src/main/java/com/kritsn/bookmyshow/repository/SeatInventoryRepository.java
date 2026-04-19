@@ -23,5 +23,7 @@ public interface SeatInventoryRepository extends JpaRepository<SeatInventory, Lo
             @Param("showId") Long showId,
             @Param("seatNumbers") List<String> seatNumbers
     );
+
+    List<SeatInventory> findByShowId(Long showId);
 }
 

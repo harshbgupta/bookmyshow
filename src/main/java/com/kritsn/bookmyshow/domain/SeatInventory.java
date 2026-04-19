@@ -66,5 +66,9 @@ public class SeatInventory {
     public void markBooked() {
         this.status = SeatStatus.BOOKED;
     }
+
+    public void markAvailable() {
+        this.status = SeatStatus.AVAILABLE;
+    }
 }
 

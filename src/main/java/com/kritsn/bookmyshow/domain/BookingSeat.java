@@ -39,5 +39,13 @@ public class BookingSeat {
         this.seatInventory = seatInventory;
         this.unitPrice = unitPrice;
     }
+
+    public Long getId() {
+        return id;
+    }
+
+    public SeatInventory getSeatInventory() {
+        return seatInventory;
+    }
 }
 
